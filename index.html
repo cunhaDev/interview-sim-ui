@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Prep TTS</title>
+    <link rel="stylesheet" href="style.css?v=5">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interview Prep</h1>
+            <p>Practice technical interviews with Real Questions and Answers</p>
+        </header>
+
+        <main class="card">
+            <div id="loading" class="state-message">Loading next question...</div>
+            
+            <div id="content" class="hidden">
+                <div class="section question-section">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <h2 style="margin-bottom: 0;">Question</h2>
+                        <button id="btn-toggle-question" class="icon-btn" title="Show/Hide Transcript">📝</button>
+                    </div>
+                    <p id="question-text" class="hidden"></p>
+                    <button id="btn-listen-question" class="btn primary">
+                        <span class="icon">🔊</span> Listen Question
+                    </button>
+                </div>
+
+                <div class="section answer-section">
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+                        <h2 style="margin-bottom: 0;">Answer</h2>
+                        <button id="btn-toggle-answer" class="icon-btn" title="Show/Hide Transcript">📝</button>
+                    </div>
+                    <p id="answer-text" class="hidden"></p>
+                    <button id="btn-listen-answer" class="btn secondary">
+                        <span class="icon">🔊</span> Listen Answer
+                    </button>
+                </div>
+            </div>
+
+            <div id="error" class="state-message hidden error-text"></div>
+        </main>
+
+        <footer>
+            <button id="btn-next" class="btn next-btn" disabled>
+                Next Question <span>→</span>
+            </button>
+        </footer>
+    </div>
+
+    <script src="script.js?v=11"></script>
+</body>
+</html>
